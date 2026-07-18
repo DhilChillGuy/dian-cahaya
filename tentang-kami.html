@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tentang Kami - Dian Cahaya Travel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f8f9ff",
+                        "outline-variant": "#bfc9c3",
+                        "surface-container-highest": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb77d",
+                        "secondary-fixed": "#ffdbca",
+                        "on-secondary-container": "#682c00",
+                        "tertiary-fixed": "#ffdcc3",
+                        "surface-container-high": "#dce9ff",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary": "#003527",
+                        "primary-fixed": "#b0f0d6",
+                        "on-surface": "#0b1c30",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#707974",
+                        "on-tertiary-fixed": "#2f1500",
+                        "surface-container": "#e5eeff",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#fd8a42",
+                        "background": "#f8f9ff",
+                        "primary-container": "#064e3b",
+                        "surface-tint": "#2b6954",
+                        "on-secondary-fixed-variant": "#763300",
+                        "on-surface-variant": "#404944",
+                        "on-primary-container": "#80bea6",
+                        "surface-variant": "#d3e4fe",
+                        "secondary": "#9b4500",
+                        "tertiary": "#4a2400",
+                        "on-primary-fixed": "#002117",
+                        "inverse-surface": "#213145",
+                        "on-tertiary-container": "#ff9939",
+                        "on-background": "#0b1c30",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#95d3ba",
+                        "tertiary-container": "#6a3700",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f8f9ff",
+                        "on-secondary-fixed": "#331200",
+                        "inverse-on-surface": "#eaf1ff",
+                        "primary-fixed-dim": "#95d3ba",
+                        "secondary-fixed-dim": "#ffb68e",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#6e3900",
+                        "on-primary-fixed-variant": "#0b513d",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-low": "#eff4ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "gutter": "24px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "caption": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "caption": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pattern-overlay {
+            background-image: radial-gradient(var(--tw-colors-primary) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky bg-surface/95 dark:bg-surface-dim/95 backdrop-blur-md shadow-sm z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-md w-full">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                Dian Cahaya Travel
+            </div>
+<div class="hidden md:flex space-x-md">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors font-body-md text-body-md" href="beranda.html">Beranda</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors font-body-md text-body-md" href="katalog-paket.html">Katalog Paket</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-bold font-body-md text-body-md" href="tentang-kami.html">Tentang Kami</a>
+</div>
+<div class="flex items-center space-x-sm">
+<button class="hidden md:flex bg-primary text-on-primary px-sm py-xs rounded-full font-label-lg text-label-lg hover:opacity-80 transition-all duration-300 ease-in-out active:scale-95" onclick="window.location.href='form-pendaftaran.html'">
+                    Daftar Sekarang
+                </button>
+<button class="text-primary dark:text-primary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim hover:opacity-80 transition-all duration-300 ease-in-out active:scale-95" onclick="window.location.href='https://wa.me/6281234567890'">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative pt-xl pb-lg px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-md">Mengenal Dian Cahaya Travel</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Berkhidmat untuk memfasilitasi perjalanan ibadah Anda dengan amanah, profesional, dan berlandaskan nilai-nilai spiritual yang mendalam.
+                </p>
+</div>
+<div class="relative w-full h-96 rounded-xl overflow-hidden shadow-lg mb-xl">
+<div class="bg-cover bg-center w-full h-full absolute inset-0" data-alt="A serene, high-quality photograph of a diverse group of Indonesian pilgrims walking peacefully towards the Kaaba in Mecca during golden hour. The warm, natural lighting highlights their expressions of devotion. The composition is wide, showcasing the majestic architecture of the Haramain in the background. The mood is tranquil and spiritual, perfectly aligning with a premium travel agency's brand identity. Deep greens and warm ambers dominate the color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHYTiVWJ9JtAnby5f6Lbc9AazIYQ8IZf809CgqrIxDaiTypEl4K7Xg1Q7pCNuwzlXNzSs8r0kXLgO2NsW9urpFbdBeLtdBbR4Z8UX8RLBZOf850T1Z5ndXalTrasnsYA4xfwm0DwxEmiNafDKAQFudHBrcyqINupuPiC6UU0I37xWVP74tJWzJSOKMLVu5oP3bePXd_VvdlwKctq-jvS_o5L9g1yLzXs2DzJTFOsvh3QrrYi9My2CRq5jCjYAk2oymZwsWh8DvT90')"></div>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+</section>
+<!-- Legalitas & Kredibilitas -->
+<section class="bg-surface-container py-xl px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">Legalitas &amp; Kepercayaan</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">
+                        Keamanan dan kenyamanan ibadah Anda adalah prioritas utama kami. Dian Cahaya Travel telah mengantongi izin resmi dari Kementerian Agama Republik Indonesia sebagai Penyelenggara Perjalanan Ibadah Umrah (PPIU).
+                    </p>
+<div class="flex items-center space-x-md bg-surface p-md rounded-lg shadow-sm w-fit border border-outline-variant/30">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="verified_user" data-weight="fill">verified_user</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Izin PPIU Resmi Kemenag RI</p>
+<p class="font-headline-md text-headline-md text-primary font-bold">No. U.123 Tahun 2024</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-surface p-md rounded-lg text-center shadow-sm">
+<p class="font-display-lg text-display-lg text-secondary mb-xs">15+</p>
+<p class="font-label-lg text-label-lg text-on-surface-variant">Tahun Pengalaman</p>
+</div>
+<div class="bg-surface p-md rounded-lg text-center shadow-sm">
+<p class="font-display-lg text-display-lg text-secondary mb-xs">10rb+</p>
+<p class="font-label-lg text-label-lg text-on-surface-variant">Jamaah Diberangkatkan</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visi & Misi -->
+<section class="py-xl px-gutter relative">
+<div class="absolute inset-0 pattern-overlay pointer-events-none"></div>
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">Visi &amp; Misi Kami</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="bg-surface-container-low p-lg rounded-xl shadow-sm border border-outline-variant/20 hover:shadow-md transition-shadow">
+<h3 class="font-headline-md text-headline-md text-primary mb-md flex items-center">
+<span class="material-symbols-outlined mr-sm text-secondary" data-icon="visibility">visibility</span> Visi
+                        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Menjadi biro perjalanan umrah dan haji pilihan utama umat Islam di Indonesia yang dikenal karena keamanahan, kualitas pelayanan premium, dan komitmen dalam membimbing jamaah meraih ibadah yang mabrur.
+                        </p>
+</div>
+<div class="bg-surface-container-low p-lg rounded-xl shadow-sm border border-outline-variant/20 hover:shadow-md transition-shadow">
+<h3 class="font-headline-md text-headline-md text-primary mb-md flex items-center">
+<span class="material-symbols-outlined mr-sm text-secondary" data-icon="flag">flag</span> Misi
+                        </h3>
+<ul class="space-y-sm font-body-md text-body-md text-on-surface-variant list-disc pl-md">
+<li>Memberikan pelayanan sepenuh hati dengan standar operasional yang jelas dan transparan.</li>
+<li>Menyediakan pembimbing ibadah (Mutawwif) yang kompeten dan berpengalaman.</li>
+<li>Mengutamakan kenyamanan jamaah melalui pemilihan fasilitas akomodasi dan transportasi terbaik.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Tim Pembimbing -->
+<section class="bg-surface py-xl px-gutter">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">Tim Pembimbing Berpengalaman</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Para Asatidz yang siap mendampingi perjalanan spiritual Anda dengan ilmu dan hikmah.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Profile Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/20 group">
+<div class="h-64 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="A professional portrait of an Indonesian Islamic scholar (Ustadz) wearing a neat white peci (cap) and a dark green suit. He has a warm, welcoming smile. The background is a softly blurred modern office interior with subtle Islamic geometric patterns on the wall. Lighting is bright, high-key, and natural, evoking trust and wisdom." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCx-u9pr6-IHnecvrQsUK0-Av9e0M3tEqFnXrxeJFmUy1YA73veT9T4ZT7J2XNSGxqj5BW39JahRT_wZ81mNFpN_vRzJA8W00x6iL6H84J6E5rXy9pb4sA-_QbB8AFAvo4u7o8okIVYoWotjQ-5ZKLQw3P7ribxltmF5Cb__v-9xNok9ntvkMqR3wI56ORnHXvxqnbjH0_jN0wlfpuu5VdhWXM-j2dlcejC-1vgMJNc0Wut4F7eMiKmxCIZmngxYrJvStvHpRbOdYM')"></div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Ust. Ahmad Syauqi, Lc., M.A.</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-md">Pembimbing Utama</p>
+<p class="font-caption text-caption text-on-surface-variant">
+                                Alumni Universitas Islam Madinah. Berpengalaman lebih dari 10 tahun mendampingi jamaah haji dan umrah dengan pendekatan fiqih yang moderat dan menyejukkan.
+                            </p>
+</div>
+</div>
+<!-- Profile Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/20 group">
+<div class="h-64 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="A professional portrait of an Indonesian Islamic scholar (Ustadz) wearing a traditional batik shirt and a black peci. He looks serene and experienced. The background is a lightly blurred elegant lobby with warm ambient lighting. The color palette incorporates deep greens and rich ambers, reflecting a premium brand aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCIt4XQsyXBxR7dYvbYdFLdJz4rdCxYmj7HwtlZvPERuJa4U1YgjTw48cGlplzt2A2wUeYVbt7zTeHCviu_l9JlEAdhNvSipaQ20-2O8S49AgmcQ2jWLMEgOLetDQ6UeoZT7TRBHWBpwF3_2FrLTYAFLfygtgjPj9Bolor30KRJr18SIEeBGGaCuIum8og52WsvFE8EI9x7D45uNdlI8hFti6FI-brsgqWpCq-JDwj4Fmg2XEMAwh-RRIE36BkSpYgXUHgfHUHw0jQ')"></div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Ust. Budi Rahman, S.Th.I</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-md">Mutawwif Senior</p>
+<p class="font-caption text-caption text-on-surface-variant">
+                                Menghafal Al-Qur'an dan sangat menguasai sejarah peradaban Islam di Makkah dan Madinah. Siap memberikan pencerahan sejarah selama perjalanan.
+                            </p>
+</div>
+</div>
+<!-- Profile Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/20 group">
+<div class="h-64 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="A professional portrait of a female Indonesian Islamic guide (Ustazah) wearing an elegant, modest dark green hijab. She expresses kindness and approachability. The background is a soft, well-lit modern space. The lighting highlights her features softly, conveying empathy and trust, essential for guiding female pilgrims." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8b_92S0I-KaakH_h0t5vbj1KNa2YQIpRJQw8vqpZgw6KGIgdwC3Sco5dnSPv4-zx74rQyDciSMNDexvy1_q50fH1ldMbloD8xSMn6k57FYuNrXNy2tXx6XdmB8hepr0tDJy6A89ZsUF5ZXt2HTGcKTqkz_1p6eOR9K5Z00OG6yWGBgCQz2Ez-iihYWGctcfXCzhukN5dtLAfNgqeXZPvYntQ3ADadeTz14sB4qogaAg7DczRLP7vwesXyc7L17uCZc_N0SFdhuzU')"></div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Hj. Siti Aisyah</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-md">Pembimbing Jamaah Wanita</p>
+<p class="font-caption text-caption text-on-surface-variant">
+                                Khusus mendampingi jamaah wanita. Sangat sabar dan telaten dalam membimbing tata cara ibadah khusus wanita selama di tanah suci.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Lokasi Kantor -->
+<section class="py-xl px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">Kunjungi Kantor Kami</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Pintu kami selalu terbuka untuk konsultasi rencana ibadah Anda.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-md bg-surface-container-low rounded-xl overflow-hidden shadow-sm border border-outline-variant/20">
+<div class="p-lg lg:col-span-1 flex flex-col justify-center">
+<div class="mb-md">
+<div class="flex items-start mb-sm">
+<span class="material-symbols-outlined text-primary mr-sm mt-1" data-icon="location_on">location_on</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Alamat Utama</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Gedung Dian Cahaya, Jl. Sudirman No. 45, Kebayoran Baru, Jakarta Selatan 12190</p>
+</div>
+</div>
+<div class="flex items-center mb-sm mt-md">
+<span class="material-symbols-outlined text-primary mr-sm" data-icon="phone">phone</span>
+<p class="font-body-md text-body-md text-on-surface-variant">(021) 555-0123</p>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary mr-sm" data-icon="mail">mail</span>
+<p class="font-body-md text-body-md text-on-surface-variant">info@diancahaya.com</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 h-80 bg-outline-variant/20">
+<!-- Embedded Map Placeholder -->
+<img alt="Peta Lokasi Kantor" class="w-full h-full object-cover" data-location="Jakarta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1zaLgpJ7zNbAjU58ZG0ZJdQJq_-prcwy4FiTALPkNDjmu8UL12aM2KWmX3_RUErO_ihVUJhEoEAxaBZ3AIhbBdaOz2PakkMxlu_UPonU6c63F90k6U3ToCca3V1qwQlibXMjheT8RbOJtJj4huxzbxHdJlawilpry3pviTOmJj1qKHQdYEJBI3KwksTVechvHq7LJ0rTli_m02hQl85n7DhjkawexqU1nCf6-FPrPQk5Gr0-0cE4-mXsdOZ6IONtfa-fMBNXdIXQ"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width bottom-0 bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container flat no shadows">
+<div class="w-full py-xl px-gutter grid grid-cols-1 md:grid-cols-4 gap-md max-w-container-max mx-auto">
+<div class="md:col-span-2">
+<div class="font-headline-md text-headline-md font-bold text-on-primary dark:text-on-primary-container mb-sm">
+                    Dian Cahaya Travel
+                </div>
+<p class="font-body-md text-body-md text-on-primary/80 mb-md max-w-md">
+                    Biro perjalanan haji dan umrah terpercaya yang mengutamakan amanah dan khidmah untuk kesempurnaan ibadah Anda.
+                </p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold mb-sm">Tautan Penting</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-md text-body-md text-on-primary/80 dark:text-on-primary-container/80 hover:text-on-primary hover:underline transition-all" href="#">Syarat &amp; Ketentuan</a></li>
+<li><a class="font-body-md text-body-md text-on-primary/80 dark:text-on-primary-container/80 hover:text-on-primary hover:underline transition-all" href="#">Kebijakan Privasi</a></li>
+<li><a class="font-body-md text-body-md text-on-primary/80 dark:text-on-primary-container/80 hover:text-on-primary hover:underline transition-all" href="#">Legalitas</a></li>
+<li><a class="font-body-md text-body-md text-on-primary/80 dark:text-on-primary-container/80 hover:text-on-primary hover:underline transition-all" href="#">Bantuan</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 mt-lg pt-md border-t border-on-primary/20 text-center">
+<p class="font-caption text-caption text-on-primary/60">
+                    © 2024 Dian Cahaya Travel. PPIU Resmi Kemenag RI. Amanah &amp; Khidmah Sepenuh Hati.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

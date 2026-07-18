@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Katalog Paket - Dian Cahaya Travel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9ff",
+                    "outline-variant": "#bfc9c3",
+                    "surface-container-highest": "#d3e4fe",
+                    "tertiary-fixed-dim": "#ffb77d",
+                    "secondary-fixed": "#ffdbca",
+                    "on-secondary-container": "#682c00",
+                    "tertiary-fixed": "#ffdcc3",
+                    "surface-container-high": "#dce9ff",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary": "#003527",
+                    "primary-fixed": "#b0f0d6",
+                    "on-surface": "#0b1c30",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#707974",
+                    "on-tertiary-fixed": "#2f1500",
+                    "surface-container": "#e5eeff",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fd8a42",
+                    "background": "#f8f9ff",
+                    "primary-container": "#064e3b",
+                    "surface-tint": "#2b6954",
+                    "on-secondary-fixed-variant": "#763300",
+                    "on-surface-variant": "#404944",
+                    "on-primary-container": "#80bea6",
+                    "surface-variant": "#d3e4fe",
+                    "secondary": "#9b4500",
+                    "tertiary": "#4a2400",
+                    "on-primary-fixed": "#002117",
+                    "inverse-surface": "#213145",
+                    "on-tertiary-container": "#ff9939",
+                    "on-background": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#95d3ba",
+                    "tertiary-container": "#6a3700",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#331200",
+                    "inverse-on-surface": "#eaf1ff",
+                    "primary-fixed-dim": "#95d3ba",
+                    "secondary-fixed-dim": "#ffb68e",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#6e3900",
+                    "on-primary-fixed-variant": "#0b513d",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-low": "#eff4ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "base": "8px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "xl": "80px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "display-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "caption": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-lg-mobile": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-lg": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "60px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "caption": [
+                            "13px",
+                            {
+                                    "lineHeight": "18px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "30px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "26px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .islamic-pattern-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23003527' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased islamic-pattern-bg">
+<!-- TopNavBar Component -->
+<nav class="bg-surface/95 backdrop-blur-md shadow-sm full-width top-0 sticky z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-md w-full">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Dian Cahaya Travel
+            </div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 font-body-md text-body-md" href="beranda.html">Beranda</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-bold font-body-md text-body-md" href="katalog-paket.html">Katalog Paket</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 font-body-md text-body-md" href="tentang-kami.html">Tentang Kami</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-md">
+<button class="hidden md:flex text-primary hover:text-primary hover:opacity-80 transition-colors" onclick="window.location.href='https://wa.me/6281234567890'">
+<span class="material-symbols-outlined">chat</span>
+</button>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-full font-label-lg text-label-lg hover:opacity-90 transition-opacity flex items-center gap-sm h-12" onclick="window.location.href='form-pendaftaran.html'">
+                    Daftar Sekarang
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="max-w-container-max mx-auto px-gutter py-lg md:py-xl min-h-screen">
+<!-- Header Section -->
+<div class="mb-lg text-center md:text-left">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-primary mb-sm">Katalog Paket</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Temukan pilihan paket Haji dan Umroh yang dirancang khusus untuk kenyamanan ibadah Anda, dengan layanan Amanah &amp; Khidmah.</p>
+</div>
+<!-- Filter & Search Section -->
+<div class="bg-surface-container-lowest rounded-xl p-md mb-lg shadow-sm border border-outline-variant/30 flex flex-col md:flex-row gap-md items-end">
+<div class="w-full md:w-1/3">
+<label class="block font-label-lg text-label-lg text-on-surface-variant mb-xs" for="jenis-paket">Jenis Layanan</label>
+<div class="relative">
+<select class="w-full h-12 bg-surface-container-low border-none rounded-lg font-body-md text-on-surface focus:ring-2 focus:ring-primary appearance-none px-md" id="jenis-paket">
+<option value="semua">Semua Paket</option>
+<option value="umroh">Umroh Reguler</option>
+<option value="umroh-plus">Umroh Plus</option>
+<option value="haji">Haji Furoda</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="w-full md:w-1/3">
+<label class="block font-label-lg text-label-lg text-on-surface-variant mb-xs" for="rentang-harga">Rentang Harga</label>
+<div class="relative">
+<select class="w-full h-12 bg-surface-container-low border-none rounded-lg font-body-md text-on-surface focus:ring-2 focus:ring-primary appearance-none px-md" id="rentang-harga">
+<option value="semua">Semua Harga</option>
+<option value="under-30">&lt; Rp 30 Juta</option>
+<option value="30-40">Rp 30 Juta - Rp 40 Juta</option>
+<option value="over-40">&gt; Rp 40 Juta</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="w-full md:w-auto md:ml-auto">
+<button class="w-full md:w-auto h-12 bg-surface-container-high text-primary px-lg rounded-lg font-label-lg text-label-lg hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">tune</span>
+                    Filter
+                </button>
+</div>
+</div>
+<!-- Package Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-surface-container flex flex-col group cursor-pointer">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene, high-quality photograph of the Kaaba in Mecca during golden hour, bathed in warm, soft sunlight. Pilgrims are gently circumambulating. The mood is peaceful and spiritual, reflecting a premium Haj and Umrah service with a light, calm aesthetic and subtle green undertones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZGFra7MqtiyPAQG7WTQctsZNDns5SdpolSNbD64NzGjnF8uvyjxXHI1VEP0kJRa4Aev1-UeG0F29Lk26h4QKkaPUUvdSFVP4H2pPcFbdIepVaw2N38vl6yYHydn08Xypj2K2jNQx6RSvuCbIFKWcD7wlqj9fetrsaErEtastxAXiWM7YItH3Sz-jPcKaF-hMzq7-kEZ29yG0FZUPvw85WYn3YDVzCRn1yrQd2m4PqQMpHLkR_oE7GiBx8E1bYNCaMHLFwcahcu6A"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur text-primary px-sm py-xs rounded-full font-caption text-caption font-semibold flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-primary-fixed"></span> Tersedia
+                    </div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Umroh Reguler Syawal</h3>
+</div>
+<div class="flex gap-sm mb-md flex-wrap">
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 9 Hari
+                        </span>
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">flight</span> Saudia Airlines
+                        </span>
+</div>
+<ul class="mb-md space-y-xs font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Hotel Bintang 4 (Makkah &amp; Madinah)
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Makan 3x Sehari (Menu Nusantara)
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Mutawwif Berpengalaman
+                        </li>
+</ul>
+<div class="pt-md border-t border-outline-variant/30 flex justify-between items-end mt-auto">
+<div>
+<span class="block font-caption text-caption text-on-surface-variant">Mulai dari</span>
+<span class="font-headline-md text-headline-md text-secondary-container font-bold">Rp 29.500.000</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-surface-container text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors" onclick="window.location.href='detail-paket.html'">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-surface-container flex flex-col group cursor-pointer relative">
+<!-- Premium Ribbon -->
+<div class="absolute -right-12 top-6 bg-secondary-container text-on-secondary-container font-label-lg text-label-lg py-xs px-xl rotate-45 z-10 shadow-sm">
+                    VIP
+                </div>
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A breathtaking view of the Prophet's Mosque (Al-Masjid an-Nabawi) in Medina at twilight. The iconic green dome is gently illuminated, and the expansive marble courtyard reflects the soft, cool evening light. The scene conveys tranquility, luxury, and spiritual devotion, aligned with a premium Islamic travel brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyJLC-9Erxr8gmK8d_w3UJCxmg-KBEEEX_EuJryB-R_yWd_nwK44q9LyGMM2FN6psJme8QSLHrfxefbCTicbJa2955SLl-Yo6r3TGF9s4F2_vatgxjjehov-NpPLpa9fNQspyy0jpZXWHo8fA4BAQd-IavWvUEOQt5K-5s0bZTMNEY1JNNWEJ0yrRr5F6lLFOw7BvI9QtMTAZum2oAkV606H8XbnWV0-uM6FZHlxtgT4OqaCggqGDFCKg4PdKtHU5pwW0PpzSaknI"/>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Umroh Plus Turki VIP</h3>
+</div>
+<div class="flex gap-sm mb-md flex-wrap">
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 12 Hari
+                        </span>
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">flight</span> Turkish Airlines
+                        </span>
+</div>
+<ul class="mb-md space-y-xs font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Hotel Bintang 5 Ring 1
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            City Tour Cappadocia &amp; Istanbul
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Kereta Cepat Haramain
+                        </li>
+</ul>
+<div class="pt-md border-t border-outline-variant/30 flex justify-between items-end mt-auto">
+<div>
+<span class="block font-caption text-caption text-on-surface-variant">Mulai dari</span>
+<span class="font-headline-md text-headline-md text-secondary-container font-bold">Rp 45.000.000</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-surface-container text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors" onclick="window.location.href='detail-paket.html'">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-surface-container flex flex-col group cursor-pointer">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up, high-quality lifestyle shot of a diverse group of pilgrims walking together near the Grand Mosque. The focus is on their expressions of peace and anticipation. The lighting is bright and natural, emphasizing the clean, white Ihram garments against the light-colored marble, fitting the minimalist Islamic geometric aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJQOwkhZN1ifkm2Eb84x0udxzQETDsnZMRWE_RpEB6fbxsmWdBw2w2VmEnIYHe6QeqTPWoRcg7ZuhFs1bbKm31n7KsmFIAncBTiYvgjh2duF3Ei-8iahnaSccJpx6tUPIqyDWnxGOME_S_oh__IkDJ6KFhfo5euZ9_94SB7m-I0nPpVDGJoODGE2fEiCXJnvoIORcVzUzpOxhye2SY9siFKeCeOGSpGVThzpDP_w_vIptA01hXOdRsRez7TET3ieu_rBpiK0yzhz8"/>
+<div class="absolute top-sm right-sm bg-error-container text-on-error-container px-sm py-xs rounded-full font-caption text-caption font-semibold flex items-center gap-xs shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span> Sisa 5 Seat
+                    </div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Umroh Akhir Tahun</h3>
+</div>
+<div class="flex gap-sm mb-md flex-wrap">
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 9 Hari
+                        </span>
+<span class="bg-surface-container-low text-on-surface-variant px-sm py-xs rounded-lg font-caption text-caption flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">flight</span> Garuda Indonesia
+                        </span>
+</div>
+<ul class="mb-md space-y-xs font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Penerbangan Direct Madinah
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Hotel Bintang 4 Premium
+                        </li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                            Pembimbing Ibadah Eksklusif
+                        </li>
+</ul>
+<div class="pt-md border-t border-outline-variant/30 flex justify-between items-end mt-auto">
+<div>
+<span class="block font-caption text-caption text-on-surface-variant">Mulai dari</span>
+<span class="font-headline-md text-headline-md text-secondary-container font-bold">Rp 32.500.000</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-surface-container text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors" onclick="window.location.href='detail-paket.html'">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More (Optional) -->
+<div class="mt-lg flex justify-center">
+<button class="border-2 border-outline-variant text-on-surface-variant px-lg py-sm rounded-full font-label-lg text-label-lg hover:border-primary hover:text-primary transition-colors h-12 flex items-center gap-sm">
+                Muat Lebih Banyak
+                <span class="material-symbols-outlined">refresh</span>
+</button>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-primary full-width bottom-0 w-full py-xl px-gutter grid grid-cols-1 md:grid-cols-4 gap-md max-w-container-max mx-auto">
+<!-- Brand/Copyright -->
+<div class="md:col-span-2 flex flex-col gap-sm">
+<div class="font-headline-md text-headline-md font-bold text-on-primary">
+                Dian Cahaya Travel
+            </div>
+<p class="font-body-md text-body-md text-on-primary/80">
+                © 2024 Dian Cahaya Travel. PPIU Resmi Kemenag RI. Amanah &amp; Khidmah Sepenuh Hati.
+            </p>
+</div>
+<!-- Links -->
+<div class="md:col-span-2 flex flex-wrap gap-md md:justify-end items-start">
+<a class="font-body-md text-body-md text-on-primary/80 hover:text-on-primary hover:underline transition-all" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-body-md text-body-md text-on-primary/80 hover:text-on-primary hover:underline transition-all" href="#">Kebijakan Privasi</a>
+<a class="font-body-md text-body-md text-on-primary/80 hover:text-on-primary hover:underline transition-all" href="#">Legalitas</a>
+<a class="font-body-md text-body-md text-on-primary/80 hover:text-on-primary hover:underline transition-all" href="#">Bantuan</a>
+</div>
+</footer>
+</body></html>
